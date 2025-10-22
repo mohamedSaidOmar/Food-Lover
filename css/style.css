@@ -515,6 +515,13 @@ form button {
     font-size: 14px;
   }
 
+    nav ul li a {
+    padding: 7px;
+    width: 100%;
+    text-align: center;
+    display: block;
+  }
+
   .about .about-content {
     flex-direction: column;
     text-align: center;
@@ -542,3 +549,4 @@ form button {
     width: 90%;
   }
 }
+
